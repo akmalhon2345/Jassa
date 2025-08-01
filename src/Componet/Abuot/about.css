@@ -1,0 +1,104 @@
+/* Karusel uchun asosiy konteyner */
+.carousel-container {
+    max-width: 900px;
+    margin: 40px auto;
+    border-radius: 15px; /* Burchaklarni biroz yumaloq qilish */
+    overflow: hidden; /* Rasmlarning burchakdan chiqib ketishini oldini olish */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); /* Karuselga chuqurlik berish */
+    position: relative;
+  }
+  
+  /* Har bir karusel elementining ichidagi rasm */
+  .carousel-item img {
+    height: 500px; /* Rasmlarning balandligi. O'zingizga moslab o'zgartirishingiz mumkin */
+    object-fit: cover; /* Rasmni to'liq maydonga moslash */
+    width: 100%;
+  }
+  
+  /* Sarlavha va matn uchun overlay */
+  .carousel-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.6); /* Yaxshi o'qilish uchun yarim shaffof qora fon */
+    color: #fff;
+    padding: 30px 20px;
+    text-align: center;
+    transition: background-color 0.3s ease;
+  }
+  
+  .carousel-caption:hover {
+    background-color: rgba(0, 0, 0, 0.75); /* Hover effektida fonni biroz to'qroq qilish */
+  }
+  
+  .carousel-caption h3 {
+    font-family: 'Playfair Display', serif; /* Chiroyli shrift */
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Soya qo'shish */
+  }
+  
+  .carousel-caption p {
+    font-family: 'Lato', sans-serif; /* O'qishga qulay shrift */
+    font-size: 1.2rem;
+    font-weight: 300;
+    margin-bottom: 0;
+    color: #f0f0f0;
+  }
+  
+  /* Karusel navigatsiya tugmalari (chap va o'ng) */
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 50px;
+    height: 50px;
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 50%; /* Dumaloq tugmalar */
+    top: 50%;
+    transform: translateY(-50%);
+    transition: background-color 0.3s ease;
+  }
+  
+  .carousel-control-prev:hover,
+  .carousel-control-next:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+  }
+  
+  .carousel-control-prev-icon,
+  .carousel-control-next-icon {
+    width: 20px;
+    height: 20px;
+  }
+  
+  /* Karusel pastidagi navigatsiya nuqtalari */
+  .carousel-indicators [data-bs-target] {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.5);
+    border: 1px solid #fff;
+    opacity: 0.8;
+    margin: 0 5px;
+  }
+  
+  .carousel-indicators .active {
+    background-color: #fff;
+    opacity: 1;
+  }
+  
+  /* Kichik ekranlar uchun moslashuvchanlik */
+  @media (max-width: 768px) {
+    .carousel-item img {
+      height: 350px; /* Mobil qurilmalarda balandlikni pasaytirish */
+    }
+  
+    .carousel-caption h3 {
+      font-size: 1.8rem;
+    }
+  
+    .carousel-caption p {
+      font-size: 1rem;
+    }
+  }
